@@ -9,7 +9,7 @@ export default function Navbar() {
   const closeMenu = () => setIsOpen(false);
 
   return (
-    <nav className="fixed top-6 left-4 right-4 md:left-8 md:right-8 xl:left-1/2 xl:-translate-x-1/2 xl:w-full xl:max-w-7xl z-50 backdrop-blur-xl bg-white/[0.03] border border-white/10 shadow-2xl rounded-2xl transition-all duration-300">
+    <nav className="fixed top-6 left-1/2 -translate-x-1/2 z-50 backdrop-blur-xl bg-white/[0.03] border border-white/10 shadow-2xl rounded-2xl transition-all duration-300 w-[90%] md:w-3/4 lg:w-2/3 xl:w-9/12 max-w-7xl">
       <div className="px-4 sm:px-6 md:px-8">
         <div className="flex justify-between items-center h-16">
           <div className="flex-shrink-0">
@@ -26,7 +26,6 @@ export default function Navbar() {
             <NavbarLink href="/#about" text="About" />
             <NavbarLink href="/#skills" text="Skills" />
             <NavbarLink href="/#experience" text="Experience" />
-            <NavbarLink href="/#articles" text="Articles" />
             <NavbarLink href="/#contact" text="Contact" />
           </div>
 
@@ -70,7 +69,6 @@ export default function Navbar() {
               <NavbarLink href="/#about" text="About" />
               <NavbarLink href="/#skills" text="Skills" />
               <NavbarLink href="/#experience" text="Experience" />
-              <NavbarLink href="/#articles" text="Articles" />
               <NavbarLink href="/#contact" text="Contact" />
             </div>
           </div>

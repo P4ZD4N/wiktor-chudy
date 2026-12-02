@@ -49,7 +49,6 @@ export default function ProjectExperience() {
         </div>
 
         <div className="lg:col-span-9">
-          {/* Zmieniono div na FadeIn, dodano key oraz delay={0} */}
           <FadeIn
             key={activeProjectId}
             direction="up"

@@ -40,12 +40,11 @@ export default function HeroSection() {
                   Software Engineer
                 </span>{' '}
                 specializing in{' '}
-                <span className="text-gray-200 font-medium">
-                  Frontend Development
-                </span>{' '}
-                with a strong focus on user experience. Passionate about
-                translating real-world needs into digital products and
-                delivering highest quality solutions.
+                <span className="text-gray-200 font-medium">Java</span> and{' '}
+                <span className="text-gray-200 font-medium">Angular</span>{' '}
+                focused on user experience and end-to-end thinking. Passionate
+                about translating real-world needs into highest quality digital
+                products.
               </p>
             </FadeIn>
 

@@ -22,21 +22,28 @@ export default function AboutSection() {
         <div className="grid xl:grid-cols-12 gap-12 xl:gap-16 mt-12 items-start text-left">
           <div className="xl:col-span-7 flex flex-col gap-10">
             <FadeIn direction="up" delay={0.1}>
-              <div>
-                <h2 className="text-xl sm:text-2xl font-bold text-gray-200 mb-4">
-                  Summary
-                </h2>
+              <div className="flex flex-col gap-3">
                 <p className="text-base sm:text-lg text-gray-400 leading-relaxed">
-                  Full of energy and commitment{' '}
+                  Most of my experience comes from{' '}
                   <strong className="text-gray-200 font-medium">
-                    Software Engineer
+                    banking systems
+                  </strong>
+                  , where I modernized and developed Frontend applications.
+                  Apart from shipping new features, my work included large-scale
+                  Angular upgrades, performance, accessibility, UX improvements
+                  and reducing production issues.
+                </p>
+
+                <p className="text-base sm:text-lg text-gray-400 leading-relaxed">
+                  Co-Founder of{' '}
+                  <strong className="text-gray-200 font-medium">
+                    WYSZCZAJ.TO
                   </strong>{' '}
-                  who combine solid frontend and backend skills with a strong
-                  focus on user experience. Passionate about translating
-                  real-world needs into digital products and delivering highest
-                  quality solutions. Always looking for opportunities where I
-                  can contribute to impactful projects that help businesses grow
-                  and succeed.
+                  — community-driven map of public toilets and bushes in Poland,
+                  currently helping 1,000+ people every month in finding best
+                  place. I'm responsible for product end-to-end, working on:
+                  UI/UX design, full-stack development, infrastructure,
+                  marketing and direction planning.
                 </p>
               </div>
             </FadeIn>
@@ -55,25 +62,24 @@ export default function AboutSection() {
                     <strong className="text-gray-200 font-medium">
                       End-to-End thinking.
                     </strong>{' '}
-                    I don't just code only my part of new functionality; I focus
-                    on the final product. I analyze user needs, business goals,
-                    UX issues and take full ownership of entire feature from day
-                    one.
+                    I take full responsibility for features and look at them
+                    from a broader perspective instead of only coding my part. I
+                    consider user needs, constraints, edge cases and other
+                    full-stack aspects of the solution.
                   </ListItem>
                   <ListItem className="text-base sm:text-lg">
                     <strong className="text-gray-200 font-medium">
                       UX Sensitivity.
                     </strong>{' '}
-                    I bridge gap between technology and design, ensuring that my
-                    code delivers an excellent user experience.
+                    I pay attention to how the interface feels and works, not
+                    only to the code behind it.
                   </ListItem>
                   <ListItem className="text-base sm:text-lg">
                     <strong className="text-gray-200 font-medium">
                       Proactivity.
                     </strong>{' '}
-                    I don't wait for issues to escalate. I actively propose
-                    improvements and drive initiatives that benefit product and
-                    client.
+                    I notice problems early and suggest improvements instead of
+                    waiting for them to become bigger issues.
                   </ListItem>
                 </div>
               </div>
@@ -90,52 +96,28 @@ export default function AboutSection() {
                 </h2>
                 <div className="flex flex-col gap-3">
                   <ListItem className="text-base sm:text-lg">
-                    Successful launch of frontend test CI pipeline for the first
-                    time in project history.
+                    Reduced Frontend bundle size by 85% (16.2 MB → 2.5 MB) and
+                    build time by 50% through an Angular upgrade (v17 → v21),
+                    removal of unused dependencies and bundler migration from
+                    Webpack to esbuild + Vite.
                   </ListItem>
                   <ListItem className="text-base sm:text-lg">
-                    Multi-version Angular upgrade from v9 to v21.
+                    Reduced Frontend error and bug occurrences from 100+ per day
+                    to zero.
                   </ListItem>
                   <ListItem className="text-base sm:text-lg">
-                    Frontend error and bug occurrences reduction from 100+ per
-                    day to zero.
+                    Launched unit test CI pipeline for the first time in project
+                    history.
                   </ListItem>
                   <ListItem className="text-base sm:text-lg">
-                    Complete UI modernization for critical cybersecurity
-                    application in Erste Bank Polska.
+                    Fully modernized UI for critical banking cybersecurity
+                    application.
                   </ListItem>
                 </div>
               </div>
             </FadeIn>
 
             <FadeIn direction="up" delay={0.35}>
-              <div className="h-px w-full bg-gradient-to-r from-white/10 to-transparent" />
-            </FadeIn>
-
-            <FadeIn direction="up" delay={0.4}>
-              <div>
-                <h2 className="text-xl sm:text-2xl font-bold text-gray-200 mb-4">
-                  Current focus
-                </h2>
-                <div className="flex flex-col gap-3">
-                  <ListItem className="text-base sm:text-lg">
-                    Expanding my expertise in both backend and frontend
-                    development, with a strong emphasis on Spring Framework
-                    ecosystem and Angular.
-                  </ListItem>
-                  <ListItem className="text-base sm:text-lg">
-                    Deepening my knowledge of DevOps tools and best practices in
-                    software architecture / Clean Code.
-                  </ListItem>
-                  <ListItem className="text-base sm:text-lg">
-                    Business-oriented approach to effectively translate customer
-                    needs into high-quality and impactful solutions.
-                  </ListItem>
-                </div>
-              </div>
-            </FadeIn>
-
-            <FadeIn direction="up" delay={0.45}>
               <div className="h-px w-full bg-gradient-to-r from-white/10 to-transparent" />
             </FadeIn>
 
@@ -149,7 +131,7 @@ export default function AboutSection() {
                     Full-stack, Frontend or Backend Engineer roles.
                   </ListItem>
                   <ListItem className="text-base sm:text-lg">
-                    Projects with Spring / Angular tech stack.
+                    Projects with Java & Angular tech stack.
                   </ListItem>
                   <ListItem className="text-base sm:text-lg">
                     Collaborate with teams focused on solving meaningful

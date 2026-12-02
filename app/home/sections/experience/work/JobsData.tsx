@@ -9,21 +9,46 @@ export type Job = {
 
 export const jobsData: Job[] = [
   {
-    id: 4,
-    role: 'Junior Software Developer (Angular) — Workflow Systems',
+    id: 5,
+    role: 'Frontend Developer (Angular) — Workflow Systems',
     company: 'BNP Paribas Bank Polska',
     period: 'Sep 2026 — Present',
-    description: `— Reduced frontend application bundle size by 85% (16.2MB to 2.5MB) and decreased build time by 50% by upgrading Angular from v17 to v21, removing unused libraries and migrating bundler from Webpack to esbuild + Vite.`,
-    skills: ['Angular', 'TypeScript', 'HTML', 'SCSS', 'Bootstrap', 'PrimeNG'],
+    description: `
+    — Reduced frontend application bundle size by 85% (16.2MB to 2.5MB) and decreased build time by 50% by upgrading Angular from v17 to v21, removing unused libraries and migrating bundler from Webpack to esbuild + Vite.
+    — Identified and addressed 6000+ problems with frontend application code by creating strict, banking-grade ESLint config (JS/TS/Angular/RxJS rules).
+    — Planned and executed modernization of deprecated Angular mechanisms in three frontend projects: migrated to standalone components, signal inputs/outputs/viewchilds, inject functions and functional interceptors/resolvers/guards.
+    — Modernized testing infrastructure by migrating from Jasmine/Karma to Vitest.`,
+    skills: [
+      'Angular',
+      'TypeScript',
+      'Vitest',
+      'HTML',
+      'SCSS',
+      'Bootstrap',
+      'PrimeNG',
+    ],
+  },
+  {
+    id: 4,
+    role: 'Co-Founder',
+    company: 'wyszczaj.to',
+    period: 'Oct 2025 — Present',
+    description: `
+    — Shipping community-driven map of public toilets and emergency spots called “bushes” in Poland. Built web application that currently helps 1,000+ people every month.
+    — Developing product end-to-end, responsible for UI/UX design, full-stack development, infrastructure, marketing and direction planning. 
+    — Expanding product visibility in social media (LinkedIn, Instagram, Facebook, TikTok) by preparing eye-catching and community-engaging content. 
+    — Designing product-related visuals, including logo and stickers, to strengthen brand identity and support promotion.
+    — Taking part in code reviews, product discussions and sprint planning.`,
+    skills: ['TypeScript', 'Astro', 'NestJS', 'HTML', 'Tailwind', 'DaisyUI'],
   },
   {
     id: 3,
     role: 'Frontend Developer (Angular) — Cybersecurity Systems',
     company: 'Erste Bank Polska',
     period: 'Apr 2026 — Aug 2026',
-    description: `— Took full ownership of frontend for key application in cybersecurity department. Acted as a standalone engineer collaborating closely with Backend Developers and Analysts to ensure seamless end-to-end feature delivery and high quality solutions.
-      — Redesigned and modernized user interface for key application in cybersecurity department. Migrated project from Angular Material 2 to v3 and improved UX by refreshing components. Replaced previous Santander design and colors to align Erste brand identity.
-      — Optimized tsconfig.json configuration to enable stricter type checking and eliminate potential bug occurrences early at the code creation stage.`,
+    description: `— Owned the entire frontend of key banking cybersecurity application by working as the only Frontend Engineer.
+      — Contributed to bank rebranding: completely redesigned application UI to replace Santander design and align Erste brand identity. Upgraded Angular Material v2 to v3 and improved UX by refreshing components.
+      — Applied strict, banking-grade tsconfig.json configuration to enhance code security and eliminate potential bug occurrences early at the code creation stage.`,
     skills: [
       'Angular',
       'TypeScript',
@@ -41,14 +66,13 @@ export const jobsData: Job[] = [
     role: 'Frontend Developer (Angular) — Cybersecurity Systems',
     company: 'Santander Bank Polska',
     period: 'Jul 2025 — Mar 2026',
-    description: `— Developed and enhanced frontend features for key Vulnerability & Compliance management application in cybersecurity department using Angular, directly supporting Cybersecurity Analysts in more effective tracking and resolving security threats.
-      — Collaborated with Cybersecurity Analysts and Backend Engineers (Django) to translate complex security requirements into intuitive UI features more precisely. Presented end-to-end ownership mindset to meet feature delivery deadlines and exact business criteria.
-      — Successfully launched frontend test CI pipeline for the first time in project history. 
-      — Modernized frontend testing infrastructure by migrating from Jasmine/Karma to Vitest, resulting in faster test execution.
+    description: `— Developed and enhanced frontend features for key banking cybersecurity application.
+      — Proactively collaborated with users (cybersecurity analysts) to propose UI enhancements that simplify complex tasks and improve operational efficiency. Gained end-to-end ownership mindset to meet feature delivery deadlines and exact business criteria.
       — Reduced frontend error and bug occurrences from 100+ per day to zero, through deep log analysis and root cause identification with Kibana — significantly improved platform stability, security and user experience. Gained proactive monitoring habit to identify potential issues before they impact users.
-      — Took ownership of frontend development for one of the biggest module of application in cybersecurity department — refactored legacy code, created new versions of audit-related forms and improved UI components used by auditors. Proactively collaborated with users of module to propose and implement enhancements that simplified complex tasks and improved operational efficiency.
-      — Contributed to multi-version Angular upgrade from v9 to v21.
-      — Identified and refactored legacy modules — took part in multiple large-scale migrations, including transition from Modules to Standalone Components and from class to functional resolvers/interceptors.`,
+      — Successfully launched frontend test CI pipeline for the first time in project history. Modernized testing infrastructure by migrating from Jasmine/Karma to Vitest.
+      — Was responsible for frontend of one of the biggest modules in application — refactored legacy code, created new versions of audit-related forms and improved UI components used by auditors. 
+      — Contributed to multi-version Angular upgrade from v9 to v21. Executed multiple large-scale migrations, including transition from NgModules to Standalone Components and from class to functional resolvers/interceptors.
+      — Identified and refactored legacy application components, resulting in better UX, performance and maintainability.`,
     skills: [
       'Angular',
       'TypeScript',

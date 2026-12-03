@@ -96,10 +96,9 @@ export default function AboutSection() {
                 </h2>
                 <div className="flex flex-col gap-3">
                   <ListItem className="text-base sm:text-lg">
-                    Reduced Frontend bundle size by 85% (16.2 MB → 2.5 MB) and
-                    build time by 50% through an Angular upgrade (v17 → v21),
-                    removal of unused dependencies and bundler migration from
-                    Webpack to esbuild + Vite.
+                    Decreased frontend application production build time by 60%
+                    by upgrading Angular from v17 to v21, removing redundant
+                    dependencies and replacing Webpack with esbuild + Vite.
                   </ListItem>
                   <ListItem className="text-base sm:text-lg">
                     Reduced Frontend error and bug occurrences from 100+ per day

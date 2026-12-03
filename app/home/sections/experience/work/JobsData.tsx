@@ -14,7 +14,7 @@ export const jobsData: Job[] = [
     company: 'BNP Paribas Bank Polska',
     period: 'Sep 2026 — Present',
     description: `
-    — Reduced frontend application bundle size by 85% (16.2MB to 2.5MB) and decreased build time by 50% by upgrading Angular from v17 to v21, removing unused libraries and migrating bundler from Webpack to esbuild + Vite.
+    — Decreased frontend application production build time by 60% by upgrading Angular from v17 to v21, removing redundant dependencies and replacing Webpack with esbuild + Vite.
     — Identified and addressed 6000+ problems with frontend application code by creating strict, banking-grade ESLint config (JS/TS/Angular/RxJS rules).
     — Planned and executed modernization of deprecated Angular mechanisms in three frontend projects: migrated to standalone components, signal inputs/outputs/viewchilds, inject functions and functional interceptors/resolvers/guards.
     — Modernized testing infrastructure by migrating from Jasmine/Karma to Vitest.`,

@@ -24,26 +24,25 @@ export default function AboutSection() {
             <FadeIn direction="up" delay={0.1}>
               <div className="flex flex-col gap-3">
                 <p className="text-base sm:text-lg text-gray-400 leading-relaxed">
-                  Most of my experience comes from{' '}
+                  Professionally, I build{' '}
                   <strong className="text-gray-200 font-medium">
-                    banking systems
-                  </strong>
-                  , where I modernized and developed Frontend applications.
-                  Apart from shipping new features, my work included large-scale
-                  Angular upgrades, performance, accessibility, UX improvements
-                  and reducing production issues.
+                    frontend
+                  </strong>{' '}
+                  applications for banks, where besides shipping new features, I
+                  work on large Angular upgrades, performance, accessibility, UX
+                  improvements and reducing production issues.
                 </p>
 
                 <p className="text-base sm:text-lg text-gray-400 leading-relaxed">
-                  Co-Founder of{' '}
+                  I&apos;m also Co-Founder of{' '}
                   <strong className="text-gray-200 font-medium">
                     WYSZCZAJ.TO
-                  </strong>{' '}
-                  — community-driven map of public toilets and bushes in Poland,
-                  currently helping 1,000+ people every month in finding best
-                  place. I'm responsible for product end-to-end, working on:
-                  UI/UX design, full-stack development, infrastructure,
-                  marketing and direction planning.
+                  </strong>
+                  , community-driven map of public toilets and bushes in Poland
+                  that currently helps 1,000+ people every month in finding best
+                  place when they need it. I take care of it end to end, working
+                  on: UI/UX design, full-stack development, infrastructure,
+                  marketing and planning what&apos;s next.
                 </p>
               </div>
             </FadeIn>
@@ -72,7 +71,8 @@ export default function AboutSection() {
                       UX Sensitivity.
                     </strong>{' '}
                     I pay attention to how the interface feels and works, not
-                    only to the code behind it.
+                    only to the code behind it. I like talking directly with
+                    users to understand what really makes their work easier.
                   </ListItem>
                   <ListItem className="text-base sm:text-lg">
                     <strong className="text-gray-200 font-medium">
@@ -101,8 +101,8 @@ export default function AboutSection() {
                     dependencies and replacing Webpack with esbuild + Vite.
                   </ListItem>
                   <ListItem className="text-base sm:text-lg">
-                    Reduced Frontend error and bug occurrences from 100+ per day
-                    to zero.
+                    Reduced frontend application error and bug occurrences from
+                    100+ per day to zero.
                   </ListItem>
                   <ListItem className="text-base sm:text-lg">
                     Launched unit test CI pipeline for the first time in project
@@ -154,7 +154,7 @@ export default function AboutSection() {
                 <div className="relative p-2 rounded-2xl bg-white/5 border border-white/10 shadow-2xl transition-transform duration-500 group-hover:-translate-y-2">
                   <div className="relative w-full aspect-[4/5] rounded-xl overflow-hidden bg-background-1">
                     <Image
-                      src="/me4.jpg"
+                      src="/me.jpeg"
                       alt="Wiktor Chudy"
                       fill
                       className="object-cover transition-transform duration-700 group-hover:scale-105"

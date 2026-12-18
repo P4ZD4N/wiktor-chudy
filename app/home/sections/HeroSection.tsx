@@ -39,12 +39,12 @@ export default function HeroSection() {
                 <span className="text-gray-200 font-medium">
                   Software Engineer
                 </span>{' '}
-                specializing in{' '}
+                who works with{' '}
                 <span className="text-gray-200 font-medium">Java</span> and{' '}
-                <span className="text-gray-200 font-medium">Angular</span>{' '}
-                focused on user experience and end-to-end thinking. Passionate
-                about translating real-world needs into highest quality digital
-                products.
+                <span className="text-gray-200 font-medium">Angular</span> and{' '}
+                genuinely enjoys making software better for the people who use
+                it. Passionate about translating real-world needs into highest
+                quality digital products.
               </p>
             </FadeIn>
 
